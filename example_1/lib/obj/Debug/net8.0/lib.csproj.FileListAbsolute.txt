@@ -1,0 +1,11 @@
+c:\Users\KORCH\projects\c#\example_1\lib\bin\Debug\net8.0\lib.deps.json
+c:\Users\KORCH\projects\c#\example_1\lib\bin\Debug\net8.0\lib.dll
+c:\Users\KORCH\projects\c#\example_1\lib\bin\Debug\net8.0\lib.pdb
+c:\Users\KORCH\projects\c#\example_1\lib\obj\Debug\net8.0\lib.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\KORCH\projects\c#\example_1\lib\obj\Debug\net8.0\lib.AssemblyInfoInputs.cache
+c:\Users\KORCH\projects\c#\example_1\lib\obj\Debug\net8.0\lib.AssemblyInfo.cs
+c:\Users\KORCH\projects\c#\example_1\lib\obj\Debug\net8.0\lib.csproj.CoreCompileInputs.cache
+c:\Users\KORCH\projects\c#\example_1\lib\obj\Debug\net8.0\lib.dll
+c:\Users\KORCH\projects\c#\example_1\lib\obj\Debug\net8.0\refint\lib.dll
+c:\Users\KORCH\projects\c#\example_1\lib\obj\Debug\net8.0\lib.pdb
+c:\Users\KORCH\projects\c#\example_1\lib\obj\Debug\net8.0\ref\lib.dll

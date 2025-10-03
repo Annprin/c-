@@ -1,0 +1,11 @@
+C:\Users\KORCH\projects\c#\example_1\lib_2\bin\Release\net8.0\lib_2.deps.json
+C:\Users\KORCH\projects\c#\example_1\lib_2\bin\Release\net8.0\lib_2.dll
+C:\Users\KORCH\projects\c#\example_1\lib_2\bin\Release\net8.0\lib_2.pdb
+C:\Users\KORCH\projects\c#\example_1\lib_2\obj\Release\net8.0\lib_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KORCH\projects\c#\example_1\lib_2\obj\Release\net8.0\lib_2.AssemblyInfoInputs.cache
+C:\Users\KORCH\projects\c#\example_1\lib_2\obj\Release\net8.0\lib_2.AssemblyInfo.cs
+C:\Users\KORCH\projects\c#\example_1\lib_2\obj\Release\net8.0\lib_2.csproj.CoreCompileInputs.cache
+C:\Users\KORCH\projects\c#\example_1\lib_2\obj\Release\net8.0\lib_2.dll
+C:\Users\KORCH\projects\c#\example_1\lib_2\obj\Release\net8.0\refint\lib_2.dll
+C:\Users\KORCH\projects\c#\example_1\lib_2\obj\Release\net8.0\lib_2.pdb
+C:\Users\KORCH\projects\c#\example_1\lib_2\obj\Release\net8.0\ref\lib_2.dll

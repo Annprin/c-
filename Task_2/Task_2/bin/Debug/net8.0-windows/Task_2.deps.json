@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Task_2/1.0.0": {
+        "dependencies": {
+          "GenTournament": "3.0.6"
+        },
+        "runtime": {
+          "Task_2.dll": {}
+        }
+      },
+      "GenTournament/3.0.6": {
+        "runtime": {
+          "lib/net8.0/GenTournament.dll": {
+            "assemblyVersion": "3.0.6.0",
+            "fileVersion": "3.0.6.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Task_2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GenTournament/3.0.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4H4w4PDUr5g+ldJuV5ebXWAidtlwIwtmqzJc4RgZTF4sXmgETzJfQwmQyLsU0ufnv1yQ8jWkD76YV8J+LjLoaA==",
+      "path": "gentournament/3.0.6",
+      "hashPath": "gentournament.3.0.6.nupkg.sha512"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+C:\Users\KORCH\projects\c#\example_1\lib_3\bin\Release\net8.0\lib_3.deps.json
+C:\Users\KORCH\projects\c#\example_1\lib_3\bin\Release\net8.0\lib_3.dll
+C:\Users\KORCH\projects\c#\example_1\lib_3\bin\Release\net8.0\lib_3.pdb
+C:\Users\KORCH\projects\c#\example_1\lib_3\obj\Release\net8.0\lib_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KORCH\projects\c#\example_1\lib_3\obj\Release\net8.0\lib_3.AssemblyInfoInputs.cache
+C:\Users\KORCH\projects\c#\example_1\lib_3\obj\Release\net8.0\lib_3.AssemblyInfo.cs
+C:\Users\KORCH\projects\c#\example_1\lib_3\obj\Release\net8.0\lib_3.csproj.CoreCompileInputs.cache
+C:\Users\KORCH\projects\c#\example_1\lib_3\obj\Release\net8.0\lib_3.dll
+C:\Users\KORCH\projects\c#\example_1\lib_3\obj\Release\net8.0\refint\lib_3.dll
+C:\Users\KORCH\projects\c#\example_1\lib_3\obj\Release\net8.0\lib_3.pdb
+C:\Users\KORCH\projects\c#\example_1\lib_3\obj\Release\net8.0\ref\lib_3.dll
